@@ -1,0 +1,8 @@
+.venv/
+videos/
+output/
+*.mp4
+
+__pycache__/
+.streamlit/secrets.toml
+to_run_it.txt
